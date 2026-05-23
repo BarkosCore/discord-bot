@@ -1,3 +1,7 @@
+.env
+/build
+.fuse_hidden*
+
 CMakeLists.txt.user
 CMakeCache.txt
 CMakeFiles
